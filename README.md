@@ -13,7 +13,7 @@
 ## 5 Labs Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
-## Quick Navigation and Lab Execution Status
+## 🧭 Quick Navigation and Lab Execution Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
@@ -24,7 +24,7 @@
 | **Lab 5** | Entra Connect  | Completed | [Go to Lab 5 >>](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
 
 ---
-## Executive Summary and Business Impact
+## 📈 Executive Summary and Business Impact
 Built a hybrid identity environment using Microsoft Entra ID, Active Directory, RBAC, PowerShell, & Entra Connect across five hands-on labs.
 - **Identity Administration:** Implemented OU design, group-based access, and least-privilege controls.
 - **Access Management:** Designed RBAC and segregation-of-duties (SoD) controls.
@@ -33,14 +33,14 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 - **Hybrid Identity:** Configured Entra Connect synchronization between on-prem AD and Entra ID.
 - **Business Impact:** Reduced access risk, strengthened governance, and improved operational efficiency.
 ---
-## Key Skills Demonstrated
+## 🛠️ Key Skills Demonstrated
 - Active Directory Administration & Hybrid Identity
 - Role-Based Access Control (RBAC) & Segregation of Duties (SoD)
 - Identity Lifecycle Management (Provisioning, Deprovisioning, Offboarding)
 - Access Governance & Certification
 - PowerShell Automation & Security Investigations
 - Microsoft Entra Connect & Directory Synchronization
-## Technologies Used
+## 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
 | Identity Platforms | Active Directory, Microsoft Entra ID, VMware Workstation, Windows Server 2022 |
@@ -48,17 +48,17 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 | Access Management | RBAC, SoD |
 | Identity Lifecycle | Provisioning, Deprovisioning |
 | Automation | PowerShell |
-## Detailed Lab Implementations and Visual Proof
+
+## 🔍Detailed Lab Implementations and Visual Proof
 <a id="lab-1-okta-tenant-setup--configuration"></a>
 ### Lab 1: AD Foundation
-
 **Key Learnings and Takeaways:**
 * Plan for leavers, not just joiners Disabled accounts need their own OU. It keeps terminated users isolated, easy to audit, and out of sync.
 * Give access to groups, not people When access lives in groups, moves and exits become a membership change, not a cleanup project.
 * Don't sync everything to the cloud If an account shouldn't have access, it shouldn't sync to Entra ID either.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -93,7 +93,7 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 * SoD stops fraud, not just paperwork - Define the conflicts before we build.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -128,7 +128,7 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 * Verify access is actually removed. Don't assume access is gone. Check group memberships, accounts, and permissions to confirm deprovisioning was successful.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -157,7 +157,7 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 * You can't spot an attack by scrolling Scrolling Event Viewer one by one will never show you a spray. Grouping the failures by account in PowerShell will — when three accounts suddenly have the exact same number of fails, that's the attack.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -188,7 +188,7 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 * Automated synchronization improves security, user lifecycle management, and operational efficiency.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 5 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 5 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -229,13 +229,13 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
-## Original Repository and Credits
+## 🧬 Original Repository and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [okpe027/IAM-HomeLab-Portfolio](https://github.com/okpe027/IAM-HomeLab-Portfolio/tree/main). 
 
-### What I adapted:
+### 🔀 What I adapted:
 - Lab structure and overall flow
 
-### What I built / added myself:
+### 🛠️ What I built / added myself:
 - Added Overall Architectural diagram, and each lab architecture diagram.
 - Rewrote RBAC matrix for 50 users.
 - Added PowerShell automation scripts.
