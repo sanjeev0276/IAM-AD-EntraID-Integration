@@ -49,7 +49,7 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 | Identity Lifecycle | Provisioning, Deprovisioning |
 | Automation | PowerShell |
 
-## 🔍Detailed Lab Implementations and Visual Proof
+## 🔍 Detailed Lab Implementations and Visual Proof
 <a id="lab-1-okta-tenant-setup--configuration"></a>
 ### Lab 1: AD Foundation
 **Key Learnings and Takeaways:**
