@@ -1,4 +1,4 @@
-# AD-Entra ID Integration Project
+# 📁 AD-Entra ID Integration Project
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-On--Prem%20Identity-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-Hybrid%20Identity-8B5A2B?style=for-the-badge&logo=microsoftentraid&logoColor=white)
 ![RBAC](https://img.shields.io/badge/RBAC-Role%20Engineering%20%26%20Access%20Governance-2E86C1?style=for-the-badge)
@@ -10,7 +10,7 @@
 **Certification Focus:** Preparing for Microsoft SC-300: Identity and Access Administrator Associate <br>
 **Environment:** Microsoft Active Directory/Entra ID
 
-## 5 Labs Architecture Overview
+## 🗺️ 5 Labs Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
 ## 🧭 Quick Navigation and Lab Execution Status
