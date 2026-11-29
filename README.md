@@ -25,7 +25,7 @@
 
 ---
 ## Executive Summary and Business Impact
-Built a hybrid identity environment using Active Directory, Microsoft Entra ID, RBAC, PowerShell, and Entra Connect across five hands-on labs.
+Built a hybrid identity environment using Microsoft Entra ID, Active Directory, RBAC, PowerShell, & Entra Connect across five hands-on labs.
 - **Identity Administration:** Implemented OU design, group-based access, and least-privilege controls.
 - **Access Management:** Designed RBAC and segregation-of-duties (SoD) controls.
 - **Identity Lifecycle:** Performed secure offboarding and access revocation with audit tracking.
