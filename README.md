@@ -152,9 +152,9 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 ### Lab 4: Lockout
 
 **Key Learnings and Takeaways:**
-* Same lockout, 3 different stories One person forgetting a password looks the same as an attack — until you check the pattern. One account = typo. One account failing super fast = old password stuck somewhere. Three accounts failing at the same time = someone spraying passwords. Don't just unlock. Figure out which one it is first.
-* Two logs tell the full story 4740 tells you who got locked. 4625 tells you why and from where. One without the other is just a guess. Always check both before you decide if it's routine or serious.
-* You can't spot an attack by scrolling Scrolling Event Viewer one by one will never show you a spray. Grouping the failures by account in PowerShell will — when three accounts suddenly have the exact same number of fails, that's the attack.
+* Same lockout, 3 different stories: 1 account = typo (Low). Rapid retries = stale cached password (Medium). 3+ accounts at once = password spray (Critical). Diagnose before unlocking.
+* Event 4740 shows who locked; Event 4625 shows why and from where (plus Logon Type). Always check both—and check for successful logons too.
+* You can't spot an attack by scrolling: Scrolling Event Viewer misses patterns. Grouping failures in PowerShell instantly exposes identical failure counts across multiple accounts.
 
 <details>
 <summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
