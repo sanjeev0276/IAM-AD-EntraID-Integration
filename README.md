@@ -86,7 +86,6 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 
 <a id="lab-2-active-directory-integration--delegated-authentication"></a>
 ### Lab 2: RBAC
-
 **Key Learnings and Takeaways:**
 * Design before you build - If it's not in the matrix, don't build it. If you built it but it's not in the matrix, that's an audit finding.
 * The matrix is the contract - Map each role to systems like — AD, Email, FinanceCore, PeopleHub, SalesPro, — plus Invoice Create / Approve / Admin. Every cell gets Allow, Deny, or Read-Only.
