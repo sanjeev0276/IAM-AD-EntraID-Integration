@@ -24,13 +24,13 @@
 
 ---
 ### 📈 Executive Summary and Business Impact
-Built a hybrid identity environment using Microsoft Entra ID, Active Directory, RBAC, PowerShell, & Entra Connect across five hands-on labs.
-- **Identity Administration:** Implemented OU design, group-based access, and least-privilege controls.
-- **Access Management:** Designed RBAC and segregation-of-duties (SoD) controls.
-- **Identity Lifecycle:** Performed secure offboarding and access revocation with audit tracking.
-- **Security Operations:** Investigated account lockouts and password-spray activity using Event Logs and PowerShell.
-- **Hybrid Identity:** Configured Entra Connect synchronization between on-prem AD and Entra ID.
-- **Business Impact:** Reduced access risk, strengthened governance, and improved operational efficiency.
+Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** across 5 labs.
+- **Admin:** OU design, group access, least-privilege
+- **Access:** RBAC + SoD controls
+- **Lifecycle:** Secure offboarding + revocation, with audit tracking
+- **Security:** Lockout + password-spray investigation via Event Logs + PowerShell
+- **Hybrid:** Entra Connect sync — on-prem AD to Entra ID
+- **Business Impact:** Less access risk, stronger governance, faster operations.
 ---
 ### 🛠️ Key Skills Demonstrated
 - Active Directory Administration & Hybrid Identity
