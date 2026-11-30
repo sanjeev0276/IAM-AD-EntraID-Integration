@@ -9,7 +9,7 @@
 **Certification Focus:** Preparing for Microsoft SC-300: Identity and Access Administrator Associate <br>
 **Environment:** Microsoft Active Directory/Entra ID
 
-## 🗺️ 5 Labs Architecture Overview
+### 🗺️ 5 Labs Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
 ## 🧭 Quick Navigation and Lab Execution Status
@@ -23,7 +23,7 @@
 | **Lab 5** | 🔀 Entra Connect  | Completed | [Go to Lab 5 >>](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
 
 ---
-## 📈 Executive Summary and Business Impact
+### 📈 Executive Summary and Business Impact
 Built a hybrid identity environment using Microsoft Entra ID, Active Directory, RBAC, PowerShell, & Entra Connect across five hands-on labs.
 - **Identity Administration:** Implemented OU design, group-based access, and least-privilege controls.
 - **Access Management:** Designed RBAC and segregation-of-duties (SoD) controls.
@@ -32,14 +32,15 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 - **Hybrid Identity:** Configured Entra Connect synchronization between on-prem AD and Entra ID.
 - **Business Impact:** Reduced access risk, strengthened governance, and improved operational efficiency.
 ---
-## 🛠️ Key Skills Demonstrated
+### 🛠️ Key Skills Demonstrated
 - Active Directory Administration & Hybrid Identity
 - Role-Based Access Control (RBAC) & Segregation of Duties (SoD)
 - Identity Lifecycle Management (Provisioning, Deprovisioning, Offboarding)
 - Access Governance & Certification
 - PowerShell Automation & Security Investigations
 - Microsoft Entra Connect & Directory Synchronization
-## 🧰 Technologies Used
+  
+### 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
 | Identity Platforms | Active Directory, Microsoft Entra ID, VMware Workstation, Windows Server 2022 |
@@ -48,7 +49,7 @@ Built a hybrid identity environment using Microsoft Entra ID, Active Directory, 
 | Identity Lifecycle | Provisioning, Deprovisioning |
 | Automation | PowerShell |
 
-## 🔍 Detailed Lab Implementations and Visual Proof
+### 🔍 Detailed Lab Implementations and Visual Proof
 <a id="lab-1-okta-tenant-setup--configuration"></a>
 ### Lab 1: AD Foundation
 **Key Learnings and Takeaways:**
