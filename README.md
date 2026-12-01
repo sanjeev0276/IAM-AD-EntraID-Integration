@@ -9,7 +9,7 @@
 **Certification Focus:** Preparing for Microsoft SC-300: Identity and Access Administrator Associate <br>
 **Environment:** Microsoft Active Directory/Entra ID
 
-### 🗺️ 5 Labs Architecture Overview
+### 🗺️ Overall Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
 ### 🧭 Quick Navigation and Lab Execution Status
