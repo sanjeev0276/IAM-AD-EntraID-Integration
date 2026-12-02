@@ -228,9 +228,6 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
----
-**🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
-
 ## 🧬 Original Repository and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [okpe027/IAM-HomeLab-Portfolio](https://github.com/okpe027/IAM-HomeLab-Portfolio/tree/main). 
 
@@ -242,9 +239,10 @@ This hands-on lab series was adapted and built upon the foundational framework p
 - Rewrote RBAC matrix for 50 users.
 - Added PowerShell automation scripts.
 - Added screenshots and validation steps.
-- All configurations, testing, and documentation in this repo.
-  
-Original work remains credited to its author. This repo is my hands-on implementation and extension of that framework.
+- All configurations, testing, and documentation in this repo. 
+---
+**🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
+
 
 
 
