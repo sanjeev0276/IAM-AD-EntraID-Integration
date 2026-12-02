@@ -228,6 +228,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
+---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
 
 ## 🧬 Original Repository and Credits
