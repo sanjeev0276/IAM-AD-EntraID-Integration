@@ -5,9 +5,9 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-4CAF50?style=flat-square&logo=powershell&logoColor=white)
 
 **Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
-**Target Roles:** IAM Engineer / Identity Engineer / Entra ID Engineer (2027)  
+**Target Roles:** IAM/IGA Engineer | Identity Engineer | Entra ID Engineer (2027)  
 **Certification Focus:** Preparing for Microsoft SC-300: Identity and Access Administrator Associate <br>
-**Environment:** Microsoft Active Directory/Entra ID
+**Environment:** Microsoft Entra ID | Active Directory
 
 ### 🗺️ Overall Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
