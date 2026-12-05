@@ -12,18 +12,18 @@
 ### 🗺️ Overall Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
-### 🧭 Quick Navigation and Lab Execution Status
+### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
-| **Lab 1** | 🏛️ AD Foundation | Completed | [Go to Lab 1 >>](#lab-1-okta-tenant-setup--configuration) |
-| **Lab 2** | 👥 RBAC | Completed | [Go to Lab 2 >>](#lab-2-active-directory-integration--delegated-authentication) |
-| **Lab 3** | 🚪 Offboarding | Completed | [Go to Lab 3 >>](#lab-3-rbac-design--access-sprawl-investigation) |
-| **Lab 4** | 🔒 Lockout  | Completed | [Go to Lab 4 >>](#lab-4-saml-20-application-integration) |
-| **Lab 5** | 🔀 Entra Connect  | Completed | [Go to Lab 5 >>](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
+| **Lab 1**| 🏛️ AD Foundation | ✅ | [Go to Lab 1 >>](#lab-1-okta-tenant-setup--configuration) |
+| **Lab 2**| 👥 RBAC | ✅ | [Go to Lab 2 >>](#lab-2-active-directory-integration--delegated-authentication) |
+| **Lab 3**| 🚪 Offboarding | ✅ | [Go to Lab 3 >>](#lab-3-rbac-design--access-sprawl-investigation) |
+| **Lab 4**| 🔒 Lockout  | ✅ | [Go to Lab 4 >>](#lab-4-saml-20-application-integration) |
+| **Lab 5**| 🔀 Entra Connect  | ✅ | [Go to Lab 5 >>](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
 
 ---
-### 📈 Executive Summary and Business Impact
+### 📈 Summary and Business Impact
 Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** across 5 labs.
 - **Admin:** OU design, group access, least-privilege
 - **Access:** RBAC + SoD controls
@@ -49,7 +49,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 | Identity Lifecycle | Provisioning, Deprovisioning |
 | Automation | PowerShell |
 
-### 🔍 Detailed Lab Implementations and Visual Proof
+### 🔍 Lab Details and Visual Proof
 <a id="lab-1-okta-tenant-setup--configuration"></a>
 ### Lab 1: AD Foundation
 **Key Learnings and Takeaways:**
