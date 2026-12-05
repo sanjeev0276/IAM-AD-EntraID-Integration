@@ -228,7 +228,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
-## 🧬 Original Repository and Credits
+## 🧬 References and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [okpe027/IAM-HomeLab-Portfolio](https://github.com/okpe027/IAM-HomeLab-Portfolio/tree/main). 
 
 ### 🔀 What I adapted:
