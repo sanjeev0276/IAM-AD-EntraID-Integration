@@ -88,7 +88,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ### Lab 2: RBAC
 **Key Learnings and Takeaways:**
 * Design before you build - If it's not in the matrix, don't build it. If you built it but it's not in the matrix, that's an audit finding.
-* The matrix is the contract - Map each role to systems like — AD, Email, FinanceCore, PeopleHub, SalesPro, — plus Invoice Create / Approve / Admin. Every cell gets Allow, Deny, or Read-Only.
+* The matrix is the contract - Map each role to systems like — AD, Email and others. Every cell gets Allow, Deny, or Read-Only.
 * SoD stops fraud, not just paperwork - Define the conflicts before we build.
 
 <details>
@@ -122,10 +122,10 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ### Lab 3: Offboarding
 
 **Key Learnings and Takeaways:**
-* Offboarding is a security process, not just an HR task. Disabled accounts and access removal help prevent unauthorized access after an employee leaves.
-* Documenting every action is important. Maintaining a provisioning/deprovisioning log creates an audit trail and supports compliance reviews.
-* Verify access is actually removed. Don't assume access is gone. Check group memberships, accounts, and permissions to confirm deprovisioning was successful.
-
+* Offboarding is security, not just HR. Disable account first. Move to Disabled_Users OU.
+* Document every action. Log date and ticket. Keep for audit. Never delete now.
+* Verify access is removed. Check groups, accounts, sessions. Do not assume.
+  
 <details>
 <summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots ➡️</b></summary>
 
