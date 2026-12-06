@@ -53,10 +53,10 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 <a id="lab-1-okta-tenant-setup--configuration"></a>
 ### Lab 1: AD Foundation
 **Key Learnings and Takeaways:**
-* Plan for leavers, not just joiners Disabled accounts need their own OU. It keeps terminated users isolated, easy to audit, and out of sync.
-* Give access to groups, not people When access lives in groups, moves and exits become a membership change, not a cleanup project.
-* Don't sync everything to the cloud If an account shouldn't have access, it shouldn't sync to Entra ID either.
-
+* Plan for leavers. Disabled accounts need their own OU. It keeps terminated users isolated. Easy to audit. Out of sync.
+* Give access to groups, not people. Permissions go to groups. Never directly to users. Moves become a membership change.
+* Don't sync everything to the cloud: If an account does not have access, does not sync to Entra ID.
+  
 <details>
 <summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots ➡️</b></summary>
 
