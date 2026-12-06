@@ -82,7 +82,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-active-directory-integration--delegated-authentication"></a>
 ### Lab 2: RBAC
@@ -116,7 +116,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-3-rbac-design--access-sprawl-investigation"></a>
 ### Lab 3: Offboarding
@@ -145,7 +145,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-4-saml-20-application-integration"></a>
 ### Lab 4: Lockout
@@ -176,7 +176,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-5-adaptive-mfa-step-up-authentication--zero-trust"></a>
 ### Lab 5: Entra Connect
@@ -226,7 +226,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 ## 🧬 References and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [okpe027/IAM-HomeLab-Portfolio](https://github.com/okpe027/IAM-HomeLab-Portfolio/tree/main). 
