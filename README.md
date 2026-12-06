@@ -151,9 +151,9 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ### Lab 4: Lockout
 
 **Key Learnings and Takeaways:**
-* Same lockout, 3 different stories: 1 account = typo (Low). Rapid retries = stale cached password (Medium). 3+ accounts at once = password spray (Critical). Diagnose before unlocking.
-* Event 4740 shows who locked; Event 4625 shows why and from where (plus Logon Type). Always check both—and check for successful logons too.
-* You can't spot an attack by scrolling: Scrolling Event Viewer misses patterns. Grouping failures in PowerShell instantly exposes identical failure counts across multiple accounts.
+* Same lockout, 3 different stories.1 account = typo/Low.Rapid retries = stale password/Medium. 3+ accounts at once = spray/Critical. 
+* Check both events. 4740 shows who locked. 4625 shows why and from where. Also check successful logons.
+* Don't scroll. Group it. Scrolling misses patterns. PowerShell grouping shows the spray.
 
 <details>
 <summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots ➡️</b></summary>
