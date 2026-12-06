@@ -6,7 +6,7 @@
 
 **Author:** Sanjeev Shrestha | DFW, TX (Shrestha Technologies)  
 **Target Roles:** IAM/IGA Engineer | Identity Engineer | Entra ID Engineer <br>
-**Certification:** Preparing for Microsoft SC-300: Identity and Access Administrator Associate <br>
+**Certification:** Preparing for Microsoft SC-300 <br>
 **Environment:** Microsoft Entra ID | Active Directory
 
 ### 🗺️ Overall Architecture Overview
