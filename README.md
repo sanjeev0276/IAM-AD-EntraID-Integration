@@ -58,7 +58,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * Don't sync everything to the cloud If an account shouldn't have access, it shouldn't sync to Entra ID either.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -92,7 +92,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * SoD stops fraud, not just paperwork - Define the conflicts before we build.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -127,7 +127,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * Verify access is actually removed. Don't assume access is gone. Check group memberships, accounts, and permissions to confirm deprovisioning was successful.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -156,7 +156,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * You can't spot an attack by scrolling: Scrolling Event Viewer misses patterns. Grouping failures in PowerShell instantly exposes identical failure counts across multiple accounts.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -187,7 +187,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * Automated synchronization improves security, user lifecycle management, and operational efficiency.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 5 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 5 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
