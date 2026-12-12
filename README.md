@@ -58,7 +58,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * Don't sync everything to the cloud: If an account does not have access, does not sync to Entra ID.
   
 <details>
-<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
@@ -92,7 +92,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * SoD stops fraud, not just paperwork - Define the conflicts before we build.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
@@ -127,7 +127,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * Verify access is removed. Check groups, accounts, sessions. Do not assume.
   
 <details>
-<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
@@ -156,7 +156,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * Don't scroll. Group it. Scrolling misses patterns. PowerShell grouping shows the spray.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
@@ -187,7 +187,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 * Automated synchronization improves security, user lifecycle management, and operational efficiency.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 5 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 5 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
