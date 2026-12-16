@@ -47,7 +47,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 | Directory Synchronization | Microsoft Entra Connect |
 | Access Management | RBAC, SoD |
 | Identity Lifecycle | Provisioning, Deprovisioning |
-| Automation | PowerShell |
+| AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
 ### 🔍 Lab Details and Visual Proof
 <a id="lab-1-okta-tenant-setup--configuration"></a>
