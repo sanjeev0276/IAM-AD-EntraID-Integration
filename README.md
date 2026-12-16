@@ -43,7 +43,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ### 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
-| Identity Platforms | Active Directory, Microsoft Entra ID, VMware Workstation, Windows Server 2022 |
+| Identity Platforms | AD, Entra ID, VMware Workstation, Windows Server 2022 |
 | Directory Synchronization | Microsoft Entra Connect |
 | Access Management | RBAC, SoD |
 | Identity Lifecycle | Provisioning, Deprovisioning |
