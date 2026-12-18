@@ -4,8 +4,8 @@
 ![RBAC](https://img.shields.io/badge/RBAC-Role_Engineering-2E86C1?style=flat-square)
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-4CAF50?style=flat-square&logo=powershell&logoColor=white)
 
-**• Author:** Sanjeev Shrestha | DFW, TX (Shrestha Technologies)  
-**• Target Roles:** IAM/IGA Engineer | Identity Engineer | Entra ID Engineer <br>
+**• Author:** Sanjeev Shrestha | DFW, TX  
+**• Target Roles:** IAM/IGA Engineer | SailPoint Engineer | Okta Engineer | Entra ID Engineer   <br>
 **• Environment:** Microsoft Entra ID | Active Directory <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 
