@@ -5,7 +5,7 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-4CAF50?style=flat-square&logo=powershell&logoColor=white)
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
-**• Target Roles:** IAM/IGA Engineer | SailPoint Engineer | Okta Engineer | Entra ID Engineer   <br>
+**• Target Roles:** IAM/IGA Engineer | Entra ID • Okta • SailPoint • Active Directory | Engineer <br>
 **• Environment:** Microsoft Entra ID | Active Directory <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 
