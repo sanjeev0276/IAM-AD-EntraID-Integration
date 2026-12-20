@@ -12,7 +12,7 @@
 ### 🗺️ Overall Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
  
----
+ ---
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
