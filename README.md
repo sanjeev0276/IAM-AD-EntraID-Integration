@@ -50,9 +50,8 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 | Identity Lifecycle | Provisioning, Deprovisioning |
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
-### 🔍 Lab Details and Visual Proof
 <a id="lab-1-okta-tenant-setup--configuration"></a>
-### Lab 1: AD Foundation
+### 🔍 Lab 1: AD Foundation
 **🔑 Key Learnings and Takeaways:**
 * Plan for leavers. Disabled accounts need their own OU. It keeps terminated users isolated. Easy to audit. Out of sync.
 * Give access to groups, not people. Permissions go to groups. Never directly to users. Moves become a membership change.
@@ -86,7 +85,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-active-directory-integration--delegated-authentication"></a>
-### Lab 2: RBAC
+### 🔍 Lab 2: RBAC
 **🔑 Key Learnings and Takeaways:**
 * Design before you build - If it's not in the matrix, don't build it. If you built it but it's not in the matrix, that's an audit finding.
 * The matrix is the contract - Map each role to systems like — AD, Email and others. Every cell gets Allow, Deny, or Read-Only.
@@ -120,7 +119,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-3-rbac-design--access-sprawl-investigation"></a>
-### Lab 3: Offboarding
+### 🔍 Lab 3: Offboarding
 **🔑 Key Learnings and Takeaways:**
 * Offboarding is security, not just HR. Disable account first. Move to Disabled_Users OU.
 * Document every action. Log date and ticket. Keep for audit. Never delete now.
@@ -148,7 +147,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-4-saml-20-application-integration"></a>
-### Lab 4: Lockout
+### 🔍 Lab 4: Lockout
 **🔑 Key Learnings and Takeaways:**
 * Same lockout, 3 different stories.1 account = typo/Low.Rapid retries = stale password/Medium. 3+ accounts at once = spray/Critical. 
 * Check both events. 4740 shows who locked. 4625 shows why and from where. Also check successful logons.
@@ -178,7 +177,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-5-adaptive-mfa-step-up-authentication--zero-trust"></a>
-### Lab 5: Entra Connect
+### 🔍 Lab 5: Entra Connect
 **🔑 Key Learnings and Takeaways:**
 * Microsoft Entra Connect bridges on-prem Active Directory and Entra ID.
 * Hybrid identity provides one consistent identity across on-prem and cloud systems.
