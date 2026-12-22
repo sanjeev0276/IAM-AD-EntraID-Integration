@@ -15,13 +15,13 @@
  ---
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
-| Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
-|-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
-| **Lab01**| 🏛️ AD Foundation | ✅ | [**Go to Lab 1 ➡️**](#lab-1-okta-tenant-setup--configuration) |
-| **Lab02**| 👥 RBAC | ✅ | [**Go to Lab 2 ➡️**](#lab-2-active-directory-integration--delegated-authentication) |
-| **Lab03**| 🚪 Offboarding | ✅ | [**Go to Lab 3 ➡️**](#lab-3-rbac-design--access-sprawl-investigation) |
-| **Lab04**| 🔒 Lockout  | ✅ | [**Go to Lab 4 ➡️**](#lab-4-saml-20-application-integration) |
-| **Lab05**| 🔀 Entra Connect  | ✅ | [**Go to Lab 5 ➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
+|Lab|Key Area|Done|
+|-|-|-|
+|[**Go to Lab01  ➡️**](#lab-1-RBAC-Model)|AD Foundation|✅|
+|[**Go to Lab02  ➡️**](#lab-2-SAML-SSO-Integration)|RBAC|✅|
+|[**Go to Lab03  ➡️**](#lab-3-MFA-Policy)|Offboarding|✅|
+|[**Go to Lab04  ➡️**](#lab-4-JML-Lifecycle)|Lockout|✅|
+|[**Go to Lab05  ➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust)|Entra Connect|✅|
 
 ---
 ### 📈 Summary and Business Impact
