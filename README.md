@@ -50,7 +50,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 | Identity Lifecycle | Provisioning, Deprovisioning |
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
-<a id="lab-1-okta-tenant-setup--configuration"></a>
+<a id="lab-1-RBAC-Model"></a>
 ### 🔍 Lab 1: AD Foundation
 **🔑 Key Learnings and Takeaways:**
 * Plan for leavers. Disabled accounts need their own OU. It keeps terminated users isolated. Easy to audit. Out of sync.
@@ -84,7 +84,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
-<a id="lab-2-active-directory-integration--delegated-authentication"></a>
+<a id="lab-2-SAML-SSO-Integration"></a>
 ### 🔍 Lab 2: RBAC
 **🔑 Key Learnings and Takeaways:**
 * Design before you build - If it's not in the matrix, don't build it. If you built it but it's not in the matrix, that's an audit finding.
@@ -118,7 +118,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
-<a id="lab-3-rbac-design--access-sprawl-investigation"></a>
+<a id="lab-3-MFA-Policy"></a>
 ### 🔍 Lab 3: Offboarding
 **🔑 Key Learnings and Takeaways:**
 * Offboarding is security, not just HR. Disable account first. Move to Disabled_Users OU.
@@ -146,7 +146,7 @@ Built hybrid identity with **Entra ID, AD, RBAC, PowerShell, & Entra Connect** a
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
-<a id="lab-4-saml-20-application-integration"></a>
+<a id="lab-4-JML-Lifecycle"></a>
 ### 🔍 Lab 4: Lockout
 **🔑 Key Learnings and Takeaways:**
 * Same lockout, 3 different stories.1 account = typo/Low.Rapid retries = stale password/Medium. 3+ accounts at once = spray/Critical. 
